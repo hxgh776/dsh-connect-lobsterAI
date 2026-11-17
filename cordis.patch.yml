@@ -1,0 +1,7 @@
+# Register the LobsterAI provider without changing the profile's default model.
+# The plugin reuses the LobsterAI desktop app's own sign-in (it READS the
+# auth_tokens row of the LobsterAI userData sqlite store); no separate login
+# flow is started and no credential is ever copied or stored.
+- insert:
+    - id: dsh-connect-lobsterai
+      name: dsh-connect-lobsterai
