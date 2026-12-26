@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — 2026-12-26
+
+- 适配 DSH 0.3.0-rc.5：放开 `peerDependencies` 中 `@deepseek-ai/dsh-host-webserver`、`@deepseek-ai/dsh-llm`、`@deepseek-ai/dsh-llm-pi-ai` 的版本上限到 `>=0.3.0-rc.1 <0.4.0-0`。
+- 客户端移除对 `@deepseek-ai/dsh-client-ui-settings-plugins` 的注入声明（该包在 0.3 已移除）。
+
 ## 0.1.0 — 2026-11-16
 
 - 接入本机已登录的 LobsterAI（网易有道）账号：provider `lobsterai` 注册进 DSH 模型选择器，20 行实测模型目录（OpenAI 兼容代理 `/api/proxy/v1`），`tool_calls` 由 DSH 本地执行。
